@@ -3,7 +3,7 @@
   "Name": "ECDICT Offline Dictionary",
   "Description": "Offline English dictionary with phonetics, definitions, word forms, and exam tags based on ECDICT SQLite",
   "Author": "community",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Website": "https://github.com/skywind3000/ECDICT",
   "ExecuteFileName": "STranslate.Plugin.Translate.EcdictOffline.dll",
   "IconPath": "icon.png"
