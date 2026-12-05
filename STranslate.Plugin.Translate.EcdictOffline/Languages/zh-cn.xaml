@@ -1,0 +1,18 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_DbPath">词典数据库路径 (stardict.db)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_DbPath_Description">留空时默认读取插件缓存目录，避免插件升级或云端备份覆盖大文件</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Browse">浏览...</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Status">数据库状态</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Recheck">重新检测</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowEnDef">显示英文释义</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowEnDef_Description">在中文释义下方额外展示原版英文释义</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowTags">显示考试与词频标签</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowTags_Description">展示四六级、考研、雅思、托福、牛津3000与柯林斯星级</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Download">获取离线词典库</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Download_Description">下载 ecdict-sqlite-28.zip 并解压出 stardict.db 后，填入上方路径或放进默认缓存目录</sys:String>
+
+</ResourceDictionary>

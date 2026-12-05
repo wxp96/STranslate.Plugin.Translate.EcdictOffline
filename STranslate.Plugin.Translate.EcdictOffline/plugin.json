@@ -1,0 +1,10 @@
+{
+  "PluginID": "f3a9c7e24b814d609e5c1a7f2b4d8601",
+  "Name": "ECDICT Offline Dictionary",
+  "Description": "Offline English dictionary with phonetics, definitions, word forms, and exam tags based on ECDICT SQLite",
+  "Author": "community",
+  "Version": "1.0.0",
+  "Website": "https://github.com/skywind3000/ECDICT",
+  "ExecuteFileName": "STranslate.Plugin.Translate.EcdictOffline.dll",
+  "IconPath": "icon.png"
+}

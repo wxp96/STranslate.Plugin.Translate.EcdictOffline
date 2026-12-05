@@ -1,0 +1,18 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_DbPath">Dictionary Database Path (stardict.db)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_DbPath_Description">Leave empty to use the plugin cache directory so upgrades and cloud backups stay lightweight</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Browse">Browse...</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Status">Database Status</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Recheck">Recheck</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowEnDef">Show English Definitions</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowEnDef_Description">Display original English definitions below Chinese translations</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowTags">Show Exam &amp; Frequency Tags</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_ShowTags_Description">Show CET4/6, IELTS, TOEFL, GRE, Oxford 3000, and Collins star ratings</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Download">Download Offline Database</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Translate_EcdictOffline_Download_Description">Download ecdict-sqlite-28.zip, extract stardict.db, and set the path above or place it in the default cache directory</sys:String>
+
+</ResourceDictionary>

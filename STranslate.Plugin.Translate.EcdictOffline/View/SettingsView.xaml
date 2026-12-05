@@ -1,0 +1,72 @@
+<UserControl
+    x:Class="STranslate.Plugin.Translate.EcdictOffline.View.SettingsView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:ikw="http://schemas.inkore.net/lib/ui/wpf"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:ui="http://schemas.inkore.net/lib/ui/wpf/modern"
+    xmlns:vm="clr-namespace:STranslate.Plugin.Translate.EcdictOffline.ViewModel"
+    d:DataContext="{d:DesignInstance Type=vm:SettingsViewModel}"
+    d:DesignHeight="480"
+    d:DesignWidth="800"
+    mc:Ignorable="d">
+
+    <ikw:SimpleStackPanel Spacing="12">
+        <!--  词典文件路径  -->
+        <ui:SettingsCard
+            Description="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_DbPath_Description}"
+            Header="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_DbPath}">
+            <ui:SettingsCard.HeaderIcon>
+                <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.Folder_24_Regular}" />
+            </ui:SettingsCard.HeaderIcon>
+            <ikw:SimpleStackPanel Orientation="Horizontal" Spacing="8">
+                <TextBox
+                    MinWidth="280"
+                    ui:ControlHelper.PlaceholderText="{Binding DefaultDatabasePath}"
+                    Text="{Binding DatabasePath, UpdateSourceTrigger=PropertyChanged}" />
+                <Button Command="{Binding BrowseDatabaseCommand}" Content="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_Browse}" />
+            </ikw:SimpleStackPanel>
+        </ui:SettingsCard>
+
+        <!--  词典状态检查  -->
+        <ui:SettingsCard
+            Description="{Binding DatabaseStatus}"
+            Header="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_Status}">
+            <ui:SettingsCard.HeaderIcon>
+                <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.Info_20_Regular}" />
+            </ui:SettingsCard.HeaderIcon>
+            <Button Command="{Binding RefreshDatabaseStatusCommand}" Content="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_Recheck}" />
+        </ui:SettingsCard>
+
+        <!--  英文释义开关  -->
+        <ui:SettingsCard
+            Description="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_ShowEnDef_Description}"
+            Header="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_ShowEnDef}">
+            <ui:SettingsCard.HeaderIcon>
+                <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.TranslateAuto_20_Regular}" />
+            </ui:SettingsCard.HeaderIcon>
+            <ui:ToggleSwitch IsOn="{Binding ShowEnglishDefinition}" />
+        </ui:SettingsCard>
+
+        <!--  考试标签开关  -->
+        <ui:SettingsCard
+            Description="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_ShowTags_Description}"
+            Header="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_ShowTags}">
+            <ui:SettingsCard.HeaderIcon>
+                <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.StyleGuide_24_Regular}" />
+            </ui:SettingsCard.HeaderIcon>
+            <ui:ToggleSwitch IsOn="{Binding ShowExamTags}" />
+        </ui:SettingsCard>
+
+        <!--  下载词典库指引  -->
+        <ui:SettingsCard
+            Description="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_Download_Description}"
+            Header="{DynamicResource STranslate_Plugin_Translate_EcdictOffline_Download}">
+            <ui:SettingsCard.HeaderIcon>
+                <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.Globe_24_Regular}" />
+            </ui:SettingsCard.HeaderIcon>
+            <ui:HyperlinkButton Content="github.com/skywind3000/ECDICT/releases" NavigateUri="https://github.com/skywind3000/ECDICT/releases" />
+        </ui:SettingsCard>
+    </ikw:SimpleStackPanel>
+</UserControl>
